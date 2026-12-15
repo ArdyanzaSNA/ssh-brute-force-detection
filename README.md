@@ -24,7 +24,7 @@ Simulasi dan konfigurasi detection rule berhasil dilakukan. Bukti hasil deteksi 
 https://drive.google.com/drive/folders/1nXSG3PnQZ8nMx2Amr0223XjRYmjUZFLY?usp=sharing
 
 ## Dokumentasi
-Lihat folder dokumentasi.
+https://github.com/ArdyanzaSNA/ssh-brute-force-detection/tree/main/dokumentasi
 
 ## Laporan
-Lihat folder laporan.
+https://github.com/ArdyanzaSNA/ssh-brute-force-detection/blob/main/laporan/LaporanDOS_KelHorrey_3TI02.pdf
