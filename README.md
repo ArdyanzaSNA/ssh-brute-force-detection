@@ -1,2 +1,30 @@
-# ssh-brute-force-detection
-Implementasi simulasi dan deteksi SSH Brute Force menggunakan Elastic Stack dan Kibana dengan detection rule untuk mengidentifikasi percobaan login SSH berulang.
+# SSH Brute Force Detection
+
+## Deskripsi
+Project ini merupakan simulasi dan implementasi deteksi aktivitas SSH Brute Force menggunakan Elastic Stack dan Kibana.
+
+## Tujuan
+- Melakukan simulasi percobaan login SSH berulang.
+- Mengumpulkan dan memvisualisasikan authentication logs.
+- Membuat detection rule untuk mengenali aktivitas brute force.
+- Mengevaluasi hasil deteksi.
+
+## Tools
+- Elasticsearch
+- Kibana
+- Elastic Agent / log source yang digunakan
+
+## Detection Rule
+SSH Brute Force Detection
+
+## Hasil
+Simulasi dan konfigurasi detection rule berhasil dilakukan. Bukti hasil deteksi tersedia pada folder dokumentasi.
+
+## Video Demo
+[Link video demonstrasi]
+
+## Dokumentasi
+Lihat folder dokumentasi.
+
+## Laporan
+Lihat folder laporan.
