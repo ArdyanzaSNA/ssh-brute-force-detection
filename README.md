@@ -21,7 +21,7 @@ SSH Brute Force Detection
 Simulasi dan konfigurasi detection rule berhasil dilakukan. Bukti hasil deteksi tersedia pada folder dokumentasi.
 
 ## Video Demo
-[Link video demonstrasi]
+https://drive.google.com/drive/folders/1nXSG3PnQZ8nMx2Amr0223XjRYmjUZFLY?usp=sharing
 
 ## Dokumentasi
 Lihat folder dokumentasi.
